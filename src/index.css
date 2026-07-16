@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(to right,
+      #555,
+      #333,
+      #1d1d1d,
+      #000);
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 420px;
+  background: #f8f8f8;
+  padding: 40px;
+  border-radius: 3px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card h1 {
+  text-align: center;
+  color: #6d7ef5;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #bdbdbd;
+  margin: 25px 0;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.input-group label {
+  width: 90px;
+  font-size: 22px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 10px;
+  font-size: 20px;
+  border: 1px solid #999;
+  outline: none;
+}
+
+.select-group {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.select-group div {
+  display: flex;
+  align-items: center;
+}
+
+.select-group label {
+  margin-right: 5px;
+  font-size: 22px;
+}
+
+.select-group select {
+  padding: 6px;
+  font-size: 18px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #03a9f4;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0288d1;
+}
+
+.result {
+  text-align: center;
+  margin-top: 25px;
+  color: #444;
+  font-size: 30px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: 90%;
+    max-width: 420px;
+    padding: 30px;
+  }
+
+  .card h1 {
+    font-size: 28px;
+  }
+
+  .input-group label,
+  .select-group label {
+    font-size: 20px;
+  }
+
+  .input-group input,
+  .select-group select {
+    font-size: 18px;
+  }
+
+  button {
+    font-size: 20px;
+  }
+
+  .result {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .container {
+    padding: 20px;
+  }
+
+  .card {
+    width: 100%;
+    padding: 25px 20px;
+  }
+
+  .card h1 {
+    font-size: 24px;
+  }
+
+  .input-group {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .input-group label {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  .input-group input {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .select-group {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .select-group div {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .select-group label {
+    font-size: 18px;
+  }
+
+  .select-group select {
+    width: 60%;
+    font-size: 16px;
+  }
+
+  button {
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .result {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 360px) {
+
+  .card {
+    padding: 20px 15px;
+  }
+
+  .card h1 {
+    font-size: 22px;
+  }
+
+  .input-group label,
+  .select-group label {
+    font-size: 16px;
+  }
+
+  .input-group input,
+  .select-group select {
+    font-size: 15px;
+  }
+
+  button {
+    font-size: 16px;
+  }
+
+  .result {
+    font-size: 20px;
+  }
+}
